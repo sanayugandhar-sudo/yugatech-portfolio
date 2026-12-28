@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yugandhar Reddy | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f8ff;
+  color: #17243b;
+  line-height: 1.7;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: white;
+  padding: 18px 8%;
+  box-shadow: 0 3px 15px #dce5f2;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav h2 span, .blue {
+  color: #2563eb;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.links a:hover {
+  color: #2563eb;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 70px 20px;
+  background:
+    radial-gradient(circle at 15% 20%, #dce9ff, transparent 35%),
+    radial-gradient(circle at 85% 80%, #e5edff, transparent 35%),
+    white;
+}
+
+.avatar {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px #b7cdfd;
+}
+
+.tag {
+  color: #2563eb;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  margin: 15px 0;
+}
+
+.hero h2 {
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 12px 6px;
+  padding: 12px 25px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: .3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #b7cdfd;
+}
+
+.btn-outline {
+  background: white;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+section {
+  padding: 75px 10%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+#about p {
+  max-width: 750px;
+  margin: auto;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px #dce5f2;
+  flex: 1 1 220px;
+  max-width: 320px;
+  transition: .3s;
+  border: 1px solid #e7edfa;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px #cbdafa;
+}
+
+.card h3 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+#contact {
+  background: #eaf1ff;
+}
+
+footer {
+  background: #17243b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero > * {
+  animation: slideUp .8s ease both;
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 15px 5%;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .links {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h2>Yuga<span>Tech.</span></h2>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="avatar">YR</div>
+
+  <p class="tag">WELCOME TO MY PORTFOLIO</p>
+
+  <h1>Hi, I'm <span class="blue">Yugandhar Reddy</span></h1>
+
+  <h2>AI & Data Science Student</h2>
+
+  <p>Learning Software Development | Building Practical Projects</p>
+
+  <div>
+    <a href="#projects" class="btn">Explore My Projects</a>
+    <a href="resume.pdf" download class="btn btn-outline">
+      Download Resume
+    </a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a B.Tech Artificial Intelligence and Data Science student
+    at KIET. I am interested in Web Development, Python and
+    Artificial Intelligence. I enjoy learning new technologies
+    and building useful software projects.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="cards">
+    <div class="card">Python</div>
+    <div class="card">Java</div>
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">Git & GitHub</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <p>Some projects I have worked on.</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>CareConnect</h3>
+      <p>Hospital management and patient support web application.</p>
+      <a class="btn"
+         href="https://github.com/sanayugandhar-sudo/careconnect"
+         target="_blank">View Project</a>
+    </div>
+
+    <div class="card">
+      <h3>ShopSmart</h3>
+      <p>E-commerce website designed for small shops.</p>
+      <a class="btn"
+         href="https://github.com/sanayugandhar-sudo"
+         target="_blank">View GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>Restaurant Management</h3>
+      <p>Restaurant ordering and management system.</p>
+      <a class="btn"
+         href="https://github.com/sanayugandhar-sudo"
+         target="_blank">View GitHub</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Let's connect and build something useful.</p>
+
+  <a class="btn"
+     href="https://github.com/sanayugandhar-sudo"
+     target="_blank">GitHub</a>
+
+  <a class="btn btn-outline"
+     href="https://www.linkedin.com/"
+     target="_blank">LinkedIn</a>
+</section>
+
+<footer>
+  <p>© 2026 Yugandhar Reddy | YugaTech</p>
+  <p>Always Learning. Always Building.</p>
+</footer>
+
+<script>
+console.log("Welcome to YugaTech Portfolio!");
+
+document.querySelectorAll(".links a").forEach(link => {
+  link.addEventListener("click", () => {
+    console.log("Opening " + link.textContent);
+  });
+});
+</script>
+
+</body>
+</html>
